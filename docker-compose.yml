@@ -1,0 +1,10 @@
+services:
+  sms-parser:
+    build: .
+    container_name: sms-parser
+    restart: always
+    env_file: .env
+    ports:
+      - "3002:3002"
+    volumes:
+      - ./.env:/app/.env:ro
